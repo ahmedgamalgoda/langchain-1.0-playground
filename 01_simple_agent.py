@@ -6,7 +6,6 @@ from dotenv import load_dotenv
 from langchain.agents import create_agent
 from langchain.tools import tool
 
-
 load_dotenv()
 
 @tool('get_weather', description="Return current weather information for a given city.", return_direct=False)
