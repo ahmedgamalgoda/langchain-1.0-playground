@@ -5,9 +5,9 @@ Personal playground and notes for following along with the LangChain 1.0 Agents 
 ## Setup
 
 1. Copy `.env.example` to `.env` (already created) and add your API keys.
-2. Install dependencies with `uv`, for example:
+2. Install dependencies (from `uv.lock`):
    ```bash
-   uv add langchain python-dotenv langchain-openai
+   uv sync
    ```
 3. Run any script with:
    ```bash
