@@ -16,7 +16,7 @@ def get_weather(city: str):
 
 agent = create_agent(
     # Free OpenRouter model that supports tools. Paid option: 'openrouter:openai/gpt-4.1-mini'
-    model='openrouter:z-ai/glm-5.3:free',
+    model='openrouter:nvidia/nemotron-3.5-lightning:free',
     tools=[get_weather],
     system_prompt='You are a helpful weather assistant. Use the get_weather tool to look up real-time weather and reply concisely.'
 )
