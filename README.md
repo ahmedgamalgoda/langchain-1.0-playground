@@ -17,7 +17,7 @@ Personal playground and notes for following along with the LangChain 1.0 Agents 
 ## Progress Checklist
 
 - [ ] `01_simple_agent.py` (6:26) — `create_agent` + `get_weather` tool
-- [ ] `02_model_only.py` (11:45) — `init_chat_model`
+- [x] `02_model_only.py` (11:45) — `init_chat_model` · [sample output](outputs/02_model_only.md)
 - [ ] `03_conversation.py` (13:40) — Message history
 - [ ] `04_streaming.py` (15:04) — Stream responses
 - [ ] `05_advanced_agent.py` (16:00) — Context + memory + structured output
