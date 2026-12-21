@@ -18,7 +18,7 @@ Personal playground and notes for following along with the LangChain 1.0 Agents 
 
 - [ ] `01_simple_agent.py` (6:26) — `create_agent` + `get_weather` tool
 - [x] `02_model_only.py` (11:45) — `init_chat_model` · [sample output](outputs/02_model_only.md)
-- [ ] `03_conversation.py` (13:40) — Message history
+- [x] `03_conversation.py` (13:40) — Message history · [sample output](outputs/03_conversation.md)
 - [ ] `04_streaming.py` (15:04) — Stream responses
 - [ ] `05_advanced_agent.py` (16:00) — Context + memory + structured output
 - [ ] `06_multimodal.py` (25:53) — Image input (`assets/sample_image.png`)
