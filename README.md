@@ -21,7 +21,7 @@ Personal playground and notes for following along with the LangChain 1.0 Agents 
 - [x] `03_conversation.py` (13:40) — Message history · [sample output](outputs/03_conversation.md)
 - [x] `04_streaming.py` (15:04) — Stream responses · [sample output](outputs/04_streaming.md)
 - [x] `05_advanced_agent.py` (16:00) — Context + memory + structured output · [sample output](outputs/05_advanced_agent.md)
-- [ ] `06_multimodal.py` (25:53) — Image input (`assets/sample_image.png`)
+- [x] `06_multimodal.py` (25:53) — Image input (`assets/sample_image_small.jpg`) · [sample output](outputs/06_multimodal.md)
 - [ ] `07_rag.py` (29:27) — Embeddings + vector store
 - [ ] `08_dynamic_prompt.py` (38:04) — Dynamic prompts
 - [ ] `09_dynamic_model.py` (43:21) — Dynamic model selection
