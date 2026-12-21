@@ -1,0 +1,33 @@
+# LangChain 1.0 Agents Crash Course
+
+Personal playground and notes for following along with the LangChain 1.0 Agents Crash Course.
+
+## Setup
+
+1. Copy `.env.example` to `.env` (already created) and add your API keys.
+2. Install dependencies with `uv`, for example:
+   ```bash
+   uv add langchain python-dotenv langchain-openai
+   ```
+3. Run any script with:
+   ```bash
+   uv run 01_simple_agent.py
+   ```
+
+## Progress Checklist
+
+- [ ] `01_simple_agent.py` (6:26) — `create_agent` + `get_weather` tool
+- [ ] `02_model_only.py` (11:45) — `init_chat_model`
+- [ ] `03_conversation.py` (13:40) — Message history
+- [ ] `04_streaming.py` (15:04) — Stream responses
+- [ ] `05_advanced_agent.py` (16:00) — Context + memory + structured output
+- [ ] `06_multimodal.py` (25:53) — Image input (`assets/sample_image.png`)
+- [ ] `07_rag.py` (29:27) — Embeddings + vector store
+- [ ] `08_dynamic_prompt.py` (38:04) — Dynamic prompts
+- [ ] `09_dynamic_model.py` (43:21) — Dynamic model selection
+- [ ] `10_custom_middleware.py` (47:14) — Custom middleware
+- [ ] `11_builtin_middleware.py` (50:14) — Built-in middleware (summarization, HITL, etc.)
+
+## Notes
+
+<!-- Add your course notes here -->

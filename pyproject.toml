@@ -1,0 +1,13 @@
+[project]
+name = "langchain-1-0-playground"
+version = "0.1.0"
+description = "Playground for the LangChain 1.0 AI agents crash course"
+readme = "README.md"
+authors = [
+    { name = "Ahmed Gamal", email = "ahmed195041@feng.bu.edu.eg" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "langchain[openai]>=1.7.1",
+    "python-dotenv>=1.2.4",
+]

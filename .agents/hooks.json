@@ -1,0 +1,16 @@
+{
+  "block-env-access": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/block-env.mjs",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
