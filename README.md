@@ -23,7 +23,7 @@ Personal playground and notes for following along with the LangChain 1.0 Agents 
 - [x] `05_advanced_agent.py` (16:00) — Context + memory + structured output · [sample output](outputs/05_advanced_agent.md)
 - [x] `06_multimodal.py` (25:53) — Image input (`assets/sample_image_small.jpg`) · [sample output](outputs/06_multimodal.md)
 - [x] `07_rag.py` (29:27) — Embeddings + vector store · [sample output](outputs/07_rag.md)
-- [ ] `08_dynamic_prompt.py` (38:04) — Dynamic prompts
+- [x] `08_dynamic_prompt.py` (38:04) — Dynamic prompts · [sample output](outputs/08_dynamic_prompt.md)
 - [ ] `09_dynamic_model.py` (43:21) — Dynamic model selection
 - [ ] `10_custom_middleware.py` (47:14) — Custom middleware
 - [ ] `11_builtin_middleware.py` (50:14) — Built-in middleware (summarization, HITL, etc.)
