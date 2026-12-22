@@ -35,14 +35,14 @@ for query in ['Which programming tools are useful?', 'Tell me about snakes.']:
 
 # --- PART 2: RAG agent (the agent searches the vector store by itself) ---
 facts = [
-    'Omar loves mangoes.',
-    'Omar enjoys dates.',
-    'Omar thinks figs taste very good.',
-    'Omar hates bananas.',
-    'Omar dislikes raspberries.',
-    'Omar despises grapefruit.',
-    'Omar loves Linux.',
-    'Omar hates slow laptops.',
+    'Ahmed loves mangoes.',
+    'Ahmed enjoys dates.',
+    'Ahmed thinks figs taste very good.',
+    'Ahmed hates bananas.',
+    'Ahmed dislikes raspberries.',
+    'Ahmed despises grapefruit.',
+    'Ahmed loves Linux.',
+    'Ahmed hates slow laptops.',
 ]
 
 knowledge_base = FAISS.from_texts(facts, embedding=embeddings)
@@ -52,7 +52,7 @@ retriever = knowledge_base.as_retriever(search_kwargs={'k': 3})
 retriever_tool = create_retriever_tool(
     retriever,
     name='kb_search',
-    description='Search the knowledge base for facts about Omar, such as what he likes and dislikes.',
+    description='Search the knowledge base for facts about Ahmed, such as what he likes and dislikes.',
 )
 
 agent = create_agent(
@@ -63,14 +63,14 @@ agent = create_agent(
     ),
     tools=[retriever_tool],
     system_prompt=(
-        'You answer questions about Omar. Always use the kb_search tool first, then answer concisely '
+        'You answer questions about Ahmed. Always use the kb_search tool first, then answer concisely '
         'using only the facts it returns. If a question has several parts, search once for each part.'
     ),
 )
 
 response = agent.invoke({
     'messages': [
-        {'role': 'user', 'content': 'Which three fruits does Omar like, and which three does he dislike?'}
+        {'role': 'user', 'content': 'Which three fruits does Ahmed like, and which three does he dislike?'}
     ]
 })
 
